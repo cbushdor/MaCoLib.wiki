@@ -2,9 +2,9 @@
 * Created By : sdo
 * File Name : Home.md
 * Creation Date :2024-02-17 02:00:35
-* Last Modified : 2024-02-17 23:16:12
+* Last Modified : 2024-02-17 23:20:34
 * Email Address : :q
-* Version : 0.0.0.51
+* Version : 0.0.0.55
 * License : 
 * 	Permission is granted to copy, distribute, and/or modify this document under the terms of the Creative Commons Attribution-NonCommercial 3.0
 * 	Unported License, which is available at http://creativecommons.org/licenses/by-nc/3.0/.
@@ -31,11 +31,11 @@ call plug#begin('~/.vim/plugged')
     " We put on line our Library that manage the Color Library and other stuff
     Plug 'cbushdor/MaCoLib'
 
-    " We call in this plugin functions declared from library MaCoLib
-    Plug 'cbushdor/MyHeadersFill_file'
+
+    " Add this line for tests purpose
+    Plug 'cbushdor/MyNewPlugin'
     " -------------------------------------------------------------------------------
 
-    Plug 'cbushdor/MyHeadersFill_file'
 call plug#end()
 ```
 
