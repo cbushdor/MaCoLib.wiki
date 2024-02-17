@@ -2,9 +2,9 @@
 * Created By : sdo
 * File Name : Home.md
 * Creation Date :2024-02-17 02:00:35
-* Last Modified : 2024-02-17 04:09:25
+* Last Modified : 2024-02-17 23:09:14
 * Email Address : :q
-* Version : 0.0.0.38
+* Version : 0.0.0.50
 * License : 
 * 	Permission is granted to copy, distribute, and/or modify this document under the terms of the Creative Commons Attribution-NonCommercial 3.0
 * 	Unported License, which is available at http://creativecommons.org/licenses/by-nc/3.0/.
@@ -35,16 +35,24 @@ call plug#begin('~/.vim/plugged')
     Plug 'cbushdor/MyHeadersFill_file'
     " -------------------------------------------------------------------------------
 
+    Plug 'cbushdor/MyHeadersFill_file'
 call plug#end()
 ```
 
-in ~/.vim/plugged/MyHeadersFill_file/plugin/MyNewVimPlugin.vim
+Create ~/.vim/plugged/MyNewPlugin/plugin/ directories:
+
+```
+cd ~/.vim/plugged/
+mkdir -p MyNewPlugin/plugin/
+cd MyNewPlugin/plugin/
+```
+
+Create MyNewVimPlugin.vim file in ~/.vim/plugged/MyNewPlugin/plugin/:
+
 
 ```
 " We call function MyStartErrorMyHeadersFill_file() when BufNewFile, or BufRead
-autocmd BufNewFile,BufRead * execute ":call MyStartErrorMyHeadersFill_file()"
-
-...
+autocmd BufNewFile * execute ":call MyStartErrorMyHeadersFill_file()"
 
 function! MyStartErrorMyHeadersFill_file(...)
     let MyArray = [
@@ -62,3 +70,12 @@ function! MyStartErrorMyHeadersFill_file(...)
     call PrintsColoredString(MyArray)
 endfunction
 ```
+
+If you open a file in ~/Downloads s.a:
+
+```
+cd ~/Downloads
+vi file.txt
+```
+
+you should have something on the screen!
