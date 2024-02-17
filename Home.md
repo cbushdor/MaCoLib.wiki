@@ -2,9 +2,9 @@
 * Created By : sdo
 * File Name : Home.md
 * Creation Date :2024-02-17 02:00:35
-* Last Modified : 2024-02-17 04:07:43
+* Last Modified : 2024-02-17 04:09:25
 * Email Address : :q
-* Version : 0.0.0.36
+* Version : 0.0.0.38
 * License : 
 * 	Permission is granted to copy, distribute, and/or modify this document under the terms of the Creative Commons Attribution-NonCommercial 3.0
 * 	Unported License, which is available at http://creativecommons.org/licenses/by-nc/3.0/.
@@ -16,7 +16,7 @@ Welcome to the MaCoLib wiki!
 
 
 Example below not fully covered watchout!
-We use MyNewVimPlugin in our example.
+We use MyHeadersFill_file in our example.
 
 ==============================================================================
 
@@ -44,7 +44,7 @@ in ~/.vim/plugged/MyHeadersFill_file/plugin/MyNewVimPlugin.vim
 " We call function MyStartErrorMyHeadersFill_file() when BufNewFile, or BufRead
 autocmd BufNewFile,BufRead * execute ":call MyStartErrorMyHeadersFill_file()"
 
-" We put online all variables from here
+...
 
 function! MyStartErrorMyHeadersFill_file(...)
     let MyArray = [
