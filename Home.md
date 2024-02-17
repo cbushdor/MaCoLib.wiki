@@ -2,9 +2,9 @@
 * Created By : sdo
 * File Name : Home.md
 * Creation Date :2024-02-17 02:00:35
-* Last Modified : 2024-02-17 23:09:14
+* Last Modified : 2024-02-17 23:16:12
 * Email Address : :q
-* Version : 0.0.0.50
+* Version : 0.0.0.51
 * License : 
 * 	Permission is granted to copy, distribute, and/or modify this document under the terms of the Creative Commons Attribution-NonCommercial 3.0
 * 	Unported License, which is available at http://creativecommons.org/licenses/by-nc/3.0/.
@@ -66,7 +66,7 @@ function! MyStartErrorMyHeadersFill_file(...)
         \ ]
         \]
 
-    call AddToPrintColorString(MyArray, "Howdy my test are here ", ':hi MyColor  term=bold ctermfg=Red guifg=#80a0ff gui=bold')
+    call AddToPrintColorString(MyArray, "Hello three", ':hi MyColor  term=bold ctermfg=Red guifg=#80a0ff gui=bold')
     call PrintsColoredString(MyArray)
 endfunction
 ```
