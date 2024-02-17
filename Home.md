@@ -2,9 +2,9 @@
 * Created By : sdo
 * File Name : Home.md
 * Creation Date :2024-02-17 02:00:35
-* Last Modified : 2024-02-17 04:04:38
+* Last Modified : 2024-02-17 04:07:43
 * Email Address : :q
-* Version : 0.0.0.34
+* Version : 0.0.0.36
 * License : 
 * 	Permission is granted to copy, distribute, and/or modify this document under the terms of the Creative Commons Attribution-NonCommercial 3.0
 * 	Unported License, which is available at http://creativecommons.org/licenses/by-nc/3.0/.
@@ -31,7 +31,7 @@ call plug#begin('~/.vim/plugged')
     " We put on line our Library that manage the Color Library and other stuff
     Plug 'cbushdor/MaCoLib'
 
-    " We call our plugin that call functions declraed in our library MaCoLib
+    " We call in this plugin functions declared from library MaCoLib
     Plug 'cbushdor/MyHeadersFill_file'
     " -------------------------------------------------------------------------------
 
@@ -44,7 +44,7 @@ in ~/.vim/plugged/MyHeadersFill_file/plugin/MyNewVimPlugin.vim
 " We call function MyStartErrorMyHeadersFill_file() when BufNewFile, or BufRead
 autocmd BufNewFile,BufRead * execute ":call MyStartErrorMyHeadersFill_file()"
 
-" We put on line all variables from here
+" We put online all variables from here
 
 function! MyStartErrorMyHeadersFill_file(...)
     let MyArray = [
