@@ -1,6 +1,20 @@
+<!-- ------------------------------------------------------
+* Created By : sdo
+* File Name : Home.md
+* Creation Date :2024-02-17 02:00:35
+* Last Modified : 2024-02-17 02:00:45
+* Email Address : cbushdor@laposte.net
+* Version : 0.0.0.2
+* License : 
+* 	Permission is granted to copy, distribute, and/or modify this document under the terms of the Creative Commons Attribution-NonCommercial 3.0
+* 	Unported License, which is available at http://creativecommons.org/licenses/by-nc/3.0/.
+* Purpose :
+------------------------------------------------------ -->
+
 Welcome to the MaCoLib wiki!
 
 ==============================================================================
+
 EXAMPLES                                                  help_MaCoLib_Example
 
 ```
