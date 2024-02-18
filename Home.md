@@ -2,9 +2,9 @@
 * Created By : sdo
 * File Name : Home.md
 * Creation Date :2024-02-17 02:00:35
-* Last Modified : 2024-02-17 23:23:00
-* Email Address : :q
-* Version : 0.0.0.57
+* Last Modified : 2024-02-18 01:25:34
+* Email Address : cbushdor@laposte.net
+* Version : 0.0.0.66
 * License : 
 * 	Permission is granted to copy, distribute, and/or modify this document under the terms of the Creative Commons Attribution-NonCommercial 3.0
 * 	Unported License, which is available at http://creativecommons.org/licenses/by-nc/3.0/.
@@ -16,19 +16,17 @@ Welcome to the MaCoLib wiki!
 
 
 Example below not fully covered watchout!
-We use MyHeadersFill_file in our example.
+We use MyNewPlugin in our example to check that our library is online!
 
-==============================================================================
+FOLLOW THIS EXAMPLE!
 
-EXAMPLES
-
-In $MYVIMRC
+In $MYVIMRC you should have something like this.
 
 ```
 call plug#begin('~/.vim/plugged')
 
     " -------------------------------------------------------------------------------
-    " We put on line our Library that manage the Color Library and other stuff
+    " We put on line our library that MAnage the COlor LIBrary and other stuff
     Plug 'cbushdor/MaCoLib'
 
 
@@ -39,7 +37,7 @@ call plug#begin('~/.vim/plugged')
 call plug#end()
 ```
 
-Create ~/.vim/plugged/MyNewPlugin/plugin/ directories:
+Create *~/.vim/plugged/MyNewPlugin/plugin/* directories:
 
 ```
 cd ~/.vim/plugged/
@@ -47,7 +45,7 @@ mkdir -p MyNewPlugin/plugin/
 cd MyNewPlugin/plugin/
 ```
 
-Create MyNewVimPlugin.vim file in ~/.vim/plugged/MyNewPlugin/plugin/:
+Create *MyNewVimPlugin.vim* file in **~/.vim/plugged/MyNewPlugin/plugin/**:
 
 
 ```
@@ -66,7 +64,9 @@ function! MyStartErrorMyHeadersFill_file(...)
         \ ]
         \]
 
-    call AddToPrintColorString(MyArray, "Hello three", ':hi MyColor  term=bold ctermfg=Red guifg=#80a0ff gui=bold')
+    call AddToPrintColorString(MyArray, 
+    \     "Hello three",
+    \     ':hi MyColor  term=bold ctermfg=Red guifg=#80a0ff gui=bold')
     call PrintsColoredString(MyArray)
 endfunction
 ```
