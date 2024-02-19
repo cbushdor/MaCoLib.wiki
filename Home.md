@@ -2,9 +2,9 @@
 * Created By : sdo
 * File Name : Home.md
 * Creation Date :2024-02-17 02:00:35
-* Last Modified : 2024-02-18 01:25:34
+* Last Modified : 2024-02-20 00:39:49
 * Email Address : cbushdor@laposte.net
-* Version : 0.0.0.66
+* Version : 0.0.0.68
 * License : 
 * 	Permission is granted to copy, distribute, and/or modify this document under the terms of the Creative Commons Attribution-NonCommercial 3.0
 * 	Unported License, which is available at http://creativecommons.org/licenses/by-nc/3.0/.
@@ -31,6 +31,8 @@ call plug#begin('~/.vim/plugged')
 
 
     " Add this line for tests purpose
+    " The following line will let vim know that you have a plugin locally
+    " follow next instructions to create it locally!
     Plug 'cbushdor/MyNewPlugin'
     " -------------------------------------------------------------------------------
 
