@@ -2,9 +2,9 @@
 * Created By : sdo
 * File Name : Home.md
 * Creation Date :2024-02-17 02:00:35
-* Last Modified : 2024-04-18 00:13:38
+* Last Modified : 2024-04-18 00:19:28
 * Email Address : cbushdor@laposte.net
-* Version : 0.0.0.76
+* Version : 0.0.0.78
 * License : 
 * 	Permission is granted to copy, distribute, and/or modify this document under the terms of the Creative Commons Attribution-NonCommercial 3.0
 * 	Unported License, which is available at http://creativecommons.org/licenses/by-nc/3.0/.
@@ -56,6 +56,8 @@ autocmd BufNewFile * execute ":call TryColors()"
 
 function! TryColors(...)
     try
+        " Read when in vim 
+        " :help :highlight
         let l:obj = MaCoLib#new(
                     \           [
                     \               ["Another test",":hi comment ctermfg=grey ctermbg=darkblue",g:MACOLIB_PRINT],
