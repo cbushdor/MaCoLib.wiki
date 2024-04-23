@@ -2,9 +2,9 @@
 * Created By : sdo
 * File Name : Home.md
 * Creation Date :2024-02-17 02:00:35
-* Last Modified : 2024-04-18 00:19:28
+* Last Modified : 2024-04-24 00:39:24
 * Email Address : cbushdor@laposte.net
-* Version : 0.0.0.78
+* Version : 0.0.0.81
 * License : 
 * 	Permission is granted to copy, distribute, and/or modify this document under the terms of the Creative Commons Attribution-NonCommercial 3.0
 * 	Unported License, which is available at http://creativecommons.org/licenses/by-nc/3.0/.
@@ -16,9 +16,9 @@ Welcome to the MaCoLib wiki!
 
 
 Example below not fully covered watchout!
-We use MyNewPlugin in our example to check that our library is online!
+We use [MyNewPlugin](https://github.com/cbushdor/MyNewPlugin) in our example to check that our library is online!
 
-FOLLOW THIS EXAMPLE!
+FOLLOW THIS OTHER EXAMPLE (**_for the one who are in a hurry_**)!
 
 In $MYVIMRC you should have something like this.
 
